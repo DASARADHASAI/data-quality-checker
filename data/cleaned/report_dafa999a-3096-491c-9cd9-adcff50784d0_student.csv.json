@@ -1,0 +1,30 @@
+{
+  "filename": "dafa999a-3096-491c-9cd9-adcff50784d0_student.csv",
+  "original_name": "dafa999a-3096-491c-9cd9-adcff50784d0_student.csv",
+  "before": {
+    "total_rows": 150,
+    "total_columns": 5,
+    "missing": 0,
+    "duplicates": 0,
+    "outliers": 0,
+    "anomalies": 8,
+    "quality_score": 98.93
+  },
+  "after": {
+    "total_rows": 142,
+    "total_columns": 5,
+    "missing": 0,
+    "duplicates": 0,
+    "outliers": 0,
+    "anomalies": 8,
+    "quality_score": 98.87
+  },
+  "comparison": {
+    "missing": 0,
+    "duplicates": 0,
+    "outliers": 0,
+    "anomalies": 0
+  },
+  "score_before": 98.93,
+  "score_after": 98.87
+}

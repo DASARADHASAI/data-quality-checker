@@ -1,0 +1,24 @@
+id,name,age,salary,department,join_date
+1,John Doe,28,65000,Engineering,2021-05-12
+2,Jane Smith,34,84000,Marketing,2019-11-23
+3,Bob Johnson,,54000,Sales,2022-01-15
+4,Alice Williams,29,72000,Engineering,
+5,Charlie Brown,45,95000,,2015-08-30
+2,Jane Smith,34,84000,Marketing,2019-11-23
+6,David Miller,22,48000,Sales,2023-06-10
+7,Eva Davis,31,69000,Engineering,2020-03-22
+8,Frank Wilson,55,1000000,Management,2010-01-05
+9,Grace Lee,26,,Marketing,2022-09-18
+10,Henry Taylor,-5,62000,Sales,2021-12-01
+1,John Doe,28,65000,Engineering,2021-05-12
+11,Ivy Clark,33,81000,Engineering,2018-07-14
+12,Jack Robinson,40,89000,Management,2016-04-20
+13,Karen Lewis,,75000,Marketing,
+14,Liam Walker,27,58000,Sales,2022-11-05
+15,Mia Hall,35,88000,Engineering,2017-02-28
+8,Frank Wilson,55,1000000,Management,2010-01-05
+16,Noah Young,24,52000,Sales,
+17,Olivia King,32,71000,Marketing,2019-09-12
+18,Peter Wright,42,92000,,2014-05-18
+19,Quinn Scott,29,-5000,Engineering,2021-08-25
+20,Rachel Green,31,68000,Sales,2020-10-10

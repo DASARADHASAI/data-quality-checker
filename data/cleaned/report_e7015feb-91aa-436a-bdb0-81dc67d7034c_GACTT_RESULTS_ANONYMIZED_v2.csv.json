@@ -1,0 +1,30 @@
+{
+  "filename": "e7015feb-91aa-436a-bdb0-81dc67d7034c_GACTT_RESULTS_ANONYMIZED_v2.csv",
+  "original_name": "e7015feb-91aa-436a-bdb0-81dc67d7034c_GACTT_RESULTS_ANONYMIZED_v2.csv",
+  "before": {
+    "total_rows": 4042,
+    "total_columns": 111,
+    "missing": 159803,
+    "duplicates": 0,
+    "outliers": 333,
+    "anomalies": 203,
+    "quality_score": 84.73
+  },
+  "after": {
+    "total_rows": 3839,
+    "total_columns": 111,
+    "missing": 30712,
+    "duplicates": 0,
+    "outliers": 266,
+    "anomalies": 192,
+    "quality_score": 96.1
+  },
+  "comparison": {
+    "missing": 129091,
+    "duplicates": 0,
+    "outliers": 67,
+    "anomalies": 11
+  },
+  "score_before": 84.73,
+  "score_after": 96.1
+}

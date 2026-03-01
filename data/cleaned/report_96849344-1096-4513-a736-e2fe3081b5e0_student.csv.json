@@ -1,0 +1,30 @@
+{
+  "filename": "96849344-1096-4513-a736-e2fe3081b5e0_student.csv",
+  "original_name": "96849344-1096-4513-a736-e2fe3081b5e0_student.csv",
+  "before": {
+    "total_rows": 150,
+    "total_columns": 5,
+    "missing": 0,
+    "duplicates": 0,
+    "outliers": 0,
+    "anomalies": 8,
+    "quality_score": 98.93
+  },
+  "after": {
+    "total_rows": 150,
+    "total_columns": 5,
+    "missing": 0,
+    "duplicates": 0,
+    "outliers": 0,
+    "anomalies": 8,
+    "quality_score": 98.93
+  },
+  "comparison": {
+    "missing": 0,
+    "duplicates": 0,
+    "outliers": 0,
+    "anomalies": 0
+  },
+  "score_before": 98.93,
+  "score_after": 98.93
+}

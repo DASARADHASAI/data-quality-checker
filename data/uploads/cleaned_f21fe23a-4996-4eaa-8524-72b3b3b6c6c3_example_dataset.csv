@@ -1,0 +1,21 @@
+id,name,age,salary,department,join_date
+1.0,John Doe,28.0,65000.0,Engineering,2021-05-12
+2.0,Jane Smith,34.0,84000.0,Marketing,2019-11-23
+3.0,Bob Johnson,,54000.0,Sales,2022-01-15
+4.0,Alice Williams,29.0,72000.0,Engineering,
+5.0,Charlie Brown,45.0,95000.0,,2015-08-30
+6.0,David Miller,22.0,48000.0,Sales,2023-06-10
+7.0,Eva Davis,31.0,69000.0,Engineering,2020-03-22
+8.0,Frank Wilson,46.0,125000.0,Management,2010-01-05
+9.0,Grace Lee,26.0,,Marketing,2022-09-18
+10.0,Henry Taylor,16.0,62000.0,Sales,2021-12-01
+11.0,Ivy Clark,33.0,81000.0,Engineering,2018-07-14
+12.0,Jack Robinson,40.0,89000.0,Management,2016-04-20
+13.0,Karen Lewis,,75000.0,Marketing,
+14.0,Liam Walker,27.0,58000.0,Sales,2022-11-05
+15.0,Mia Hall,35.0,88000.0,Engineering,2017-02-28
+16.0,Noah Young,24.0,52000.0,Sales,
+17.0,Olivia King,32.0,71000.0,Marketing,2019-09-12
+18.0,Peter Wright,42.0,92000.0,,2014-05-18
+19.0,Quinn Scott,29.0,21000.0,Engineering,2021-08-25
+20.0,Rachel Green,31.0,68000.0,Sales,2020-10-10

@@ -1,0 +1,30 @@
+{
+  "filename": "13d31722-a486-4ec1-9c23-662b9c8cae95_example_dataset.csv",
+  "original_name": "13d31722-a486-4ec1-9c23-662b9c8cae95_example_dataset.csv",
+  "before": {
+    "total_rows": 23,
+    "total_columns": 6,
+    "missing": 8,
+    "duplicates": 3,
+    "outliers": 6,
+    "anomalies": 2,
+    "quality_score": 92.46
+  },
+  "after": {
+    "total_rows": 20,
+    "total_columns": 6,
+    "missing": 8,
+    "duplicates": 0,
+    "outliers": 0,
+    "anomalies": 1,
+    "quality_score": 96.33
+  },
+  "comparison": {
+    "missing": 0,
+    "duplicates": 3,
+    "outliers": 6,
+    "anomalies": 1
+  },
+  "score_before": 92.46,
+  "score_after": 96.33
+}

@@ -1,0 +1,30 @@
+{
+  "filename": "fddbc638-9ac3-4b09-8ca8-80751beea5c7_AI_Data_Quality_Checker_Hackathon.csv",
+  "original_name": "fddbc638-9ac3-4b09-8ca8-80751beea5c7_AI_Data_Quality_Checker_Hackathon.csv",
+  "before": {
+    "total_rows": 10000,
+    "total_columns": 15,
+    "missing": 0,
+    "duplicates": 3,
+    "outliers": 4814,
+    "anomalies": 500,
+    "quality_score": 98.35
+  },
+  "after": {
+    "total_rows": 9497,
+    "total_columns": 15,
+    "missing": 0,
+    "duplicates": 2,
+    "outliers": 256,
+    "anomalies": 475,
+    "quality_score": 98.96
+  },
+  "comparison": {
+    "missing": 0,
+    "duplicates": 1,
+    "outliers": 4558,
+    "anomalies": 25
+  },
+  "score_before": 98.35,
+  "score_after": 98.96
+}

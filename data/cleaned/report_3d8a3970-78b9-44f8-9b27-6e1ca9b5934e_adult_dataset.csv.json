@@ -1,0 +1,30 @@
+{
+  "filename": "3d8a3970-78b9-44f8-9b27-6e1ca9b5934e_adult_dataset.csv",
+  "original_name": "3d8a3970-78b9-44f8-9b27-6e1ca9b5934e_adult_dataset.csv",
+  "before": {
+    "total_rows": 32561,
+    "total_columns": 15,
+    "missing": 0,
+    "duplicates": 24,
+    "outliers": 15572,
+    "anomalies": 1628,
+    "quality_score": 98.35
+  },
+  "after": {
+    "total_rows": 30910,
+    "total_columns": 15,
+    "missing": 0,
+    "duplicates": 23,
+    "outliers": 885,
+    "anomalies": 1546,
+    "quality_score": 98.95
+  },
+  "comparison": {
+    "missing": 0,
+    "duplicates": 1,
+    "outliers": 14687,
+    "anomalies": 82
+  },
+  "score_before": 98.35,
+  "score_after": 98.95
+}
