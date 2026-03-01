@@ -36,7 +36,7 @@ npm run dev
 The React frontend will start on `http://localhost:5173`.
 
 ## Architecture Note
-- Local testing uses `data/results.json` as a simple file-based database for tracking executed analyses.
+- The application uses a local **SQLite database** (`data/quality_results.db`) to track historically executed analyses and generate comparison reports.
 - An example messy dataset is provided in `data/example_dataset.csv` holding test data (missing fields, duplicates, and salary outliers like 1,000,000).
 
 ---
